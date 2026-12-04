@@ -22,3 +22,14 @@
 .date-entry{margin-top:22px}.date-entry>label{display:block;margin-bottom:14px}.date-entry input[type=date],.calendar-jump input,.calendar-jump select{display:block;width:100%;min-width:0;padding:12px;border:1px solid #c7ceca;border-radius:10px;background:#fff;color:var(--ink);font:inherit;margin-top:6px}.date-entry .custom-range-toggle{display:flex;align-items:center;gap:10px;font-size:14px}.custom-range-toggle input{accent-color:var(--red);width:18px;height:18px}.date-entry [hidden]{display:none!important}.calendar-jump{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0 8px}.calendar-jump label{font-size:14px}.clear-dates{display:block;margin:16px 0 0 auto;border:0;border-bottom:1px solid currentColor;background:none;color:var(--red);padding:6px;font-size:14px}.clear-dates:disabled{opacity:.4;cursor:default}.date-entry input:focus-visible,.calendar-jump input:focus-visible,.calendar-jump select:focus-visible,.clear-dates:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 
 .travel-calendar .date-entry .custom-range-toggle{flex-direction:row;justify-content:flex-start;align-items:center}.travel-calendar .custom-range-toggle input{margin:0;flex:0 0 18px}.travel-calendar input:disabled{opacity:.5}
+
+/* Keep program actions visible in a dedicated mobile header row. */
+@media(max-width:1000px){
+  body:is(.individual-experience,.group-experience) header{height:auto;min-height:132px;display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:10px 12px;padding:12px 22px;align-items:center}
+  body:is(.individual-experience,.group-experience) header>.brand{grid-column:1;grid-row:1;justify-self:start}
+  body:is(.individual-experience,.group-experience) header>.menu{display:block;grid-column:2;grid-row:1;width:44px;height:44px;background:none;border:0;font-size:23px;color:var(--ink)}
+  body:is(.individual-experience,.group-experience) header>.nav-cta{display:flex;grid-column:1/-1;grid-row:2;align-items:center;justify-content:center;min-height:44px;width:100%;padding:11px 16px;font-size:14px;text-align:center;line-height:1.4}
+  body:is(.individual-experience,.group-experience) header>nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:24px;z-index:5;font-size:16px;flex-direction:column;max-height:calc(100dvh - 145px);overflow:auto;border-bottom:1px solid #e5dce0}
+  body:is(.individual-experience,.group-experience) header>nav.open{display:flex}
+  html:has(body.individual-experience),html:has(body.group-experience){scroll-padding-top:155px}
+}
