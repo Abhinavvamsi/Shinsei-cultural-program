@@ -1,0 +1,479 @@
+{
+  "cities": [
+    {
+      "id": "mie",
+      "name": "Mie",
+      "tagline": "Where Students Don't Just Visit Japan, They Live It",
+      "icon": null,
+      "accent": "from-emerald-500/20 to-teal-500/10",
+      "badge": "The Heart of the Program",
+      "image": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=1200&q=80",
+      "highlights": [
+        "Shima coast",
+        "Ise shrines",
+        "Iga history",
+        "Yokkaichi city"
+      ],
+      "paragraphs": [
+        "Most people imagine Japan through the bright lights of Tokyo, the temples of Kyoto, or the excitement of Osaka. But the Japan that stays in your heart is often quieter, deeper, and more personal. That is the Japan students discover in Mie.",
+        "Mie is not a place where students simply rush from one tourist spot to another. It is a place where they wake up to calm mornings, breathe fresh coastal air, walk through peaceful neighbourhoods, and slowly begin to understand how life in Japan truly feels.",
+        "Here, students can explore the breathtaking landscapes of Shima, the spiritual atmosphere of Ise, the historic charm of Iga, and the everyday beauty of local Japanese towns — from cycling scenic routes to learning calligraphy, wearing kimono, and enjoying Japanese food, music, and culture.",
+        "Mie is the heart of our program because it allows students to experience Japan not as tourists, but as temporary members of a local community. It is calm, beautiful, safe, personal, and unforgettable."
+      ]
+    },
+    {
+      "id": "kyoto",
+      "name": "Kyoto",
+      "tagline": "Where Japan's Past Still Feels Alive",
+      "icon": null,
+      "accent": "from-rose-500/20 to-amber-500/10",
+      "badge": "Cultural Soul",
+      "image": "https://images.unsplash.com/photo-1492571350019-22de08371fd3?w=1200&q=80",
+      "highlights": [
+        "Wooden streets",
+        "Heritage temples",
+        "Stone pathways",
+        "Modern cafés"
+      ],
+      "paragraphs": [
+        "Kyoto is the Japan many students have dreamed of before they ever arrive. It is the city of quiet temples, wooden streets, stone pathways, traditional houses, and timeless elegance. Every corner of Kyoto carries a story.",
+        "A visit to Kyoto feels different from a normal city trip. It gives students a chance to slow down and experience the grace of traditional Japan — calm, thoughtful, and almost cinematic.",
+        "But Kyoto is not only about history. Behind its temples and traditional streets, students will find cafés, shopping areas, modern food culture, and young people from all over the world. The old and the new live together effortlessly.",
+        "For students interested in Japanese language, culture, anime, history, or photography, Kyoto becomes one of the most memorable parts of the journey. It is not just a destination — it is the feeling of stepping into Japan's soul."
+      ]
+    },
+    {
+      "id": "osaka",
+      "name": "Osaka",
+      "tagline": "The Energy, Food, and Excitement of Modern Japan",
+      "icon": null,
+      "accent": "from-orange-500/20 to-pink-500/10",
+      "badge": "Energy & Fun",
+      "image": "https://images.unsplash.com/photo-1590559899731-a382839e5549?w=1200&q=80",
+      "highlights": [
+        "Street food",
+        "Glowing signboards",
+        "Universal Studios",
+        "Youth culture"
+      ],
+      "paragraphs": [
+        "Osaka shows students a completely different side of Japan. If Mie is peaceful and Kyoto is traditional, Osaka is alive with energy — bright, bold, friendly, youthful, and full of movement.",
+        "Osaka is famous for its food culture and friendly atmosphere. From trying local dishes and exploring lively streets to shopping, city lights, and youth culture, Osaka gives students the fun, modern, and social side of Japan.",
+        "For many students, Osaka also feels familiar from videos, anime, and travel reels. With the option of Universal Studios Japan, the city becomes even more exciting — a mix of cultural learning and unforgettable fun.",
+        "Osaka adds speed, colour, and excitement to the program. It is the place where students don't just see Japan — they feel its energy."
+      ]
+    },
+    {
+      "id": "nagoya",
+      "name": "Nagoya",
+      "tagline": "A Modern Japanese City That Feels Real and Inspiring",
+      "icon": null,
+      "accent": "from-sky-500/20 to-indigo-500/10",
+      "badge": "Real Modern Japan",
+      "image": "https://images.unsplash.com/photo-1554188248-986adbb73be4?w=1200&q=80",
+      "highlights": [
+        "Clean streets",
+        "Shopping districts",
+        "Efficient transport",
+        "Bridge city"
+      ],
+      "paragraphs": [
+        "Nagoya is one of Japan's most practical and underrated cities. It is modern, clean, well-connected, and full of everyday Japanese life — a major city that still feels calm, organised, and easy to understand.",
+        "Students can observe how people live, study, work, travel, eat, and shop in a real Japanese urban environment. The city offers shopping streets, food culture, museums, modern buildings, and the quiet efficiency Japan is known for.",
+        "Beautifully positioned between Mie, Kyoto, Osaka, and Tokyo, Nagoya is a natural bridge between local Japan and big-city Japan. Modern but not chaotic. Urban but not overwhelming.",
+        "Nagoya is where students begin to imagine something bigger: 'What would it feel like to study here? Work here? Build a future here?' That is why Nagoya is more than a stop on the journey — it's a glimpse into real modern Japan."
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "name": "Starter Japan",
+      "price": "₹1.19",
+      "unit": "lakhs",
+      "tagline": "Your first step into the Land of the Rising Sun",
+      "icon": null,
+      "color": "from-sky-400/20 to-sky-600/5",
+      "accent": "text-sky-600",
+      "accentBg": "bg-sky-100",
+      "border": "border-sky-400/40",
+      "days": "7 Days",
+      "bestFor": [
+        {
+          "emoji": "🎓",
+          "text": "First-time international students"
+        },
+        {
+          "emoji": "🏫",
+          "text": "Schools wanting affordable Japan exposure"
+        },
+        {
+          "emoji": "💰",
+          "text": "Students with a lower budget"
+        }
+      ],
+      "features": [
+        {
+          "emoji": "🏠",
+          "text": "Homestay in Mie"
+        },
+        {
+          "emoji": "🎵",
+          "text": "Music, Karaoke, Onsen & Sports"
+        },
+        {
+          "emoji": "🗣️",
+          "text": "Language learning"
+        },
+        {
+          "emoji": "✍️",
+          "text": "Calligraphy"
+        },
+        {
+          "emoji": "👘",
+          "text": "Kimono / Yukata experience"
+        },
+        {
+          "emoji": "🍱",
+          "text": "Japanese food experience"
+        },
+        {
+          "emoji": "🗺️",
+          "text": "Ise / Shima local exploration"
+        },
+        {
+          "emoji": "🎡",
+          "text": "Spain Mura or local attraction"
+        },
+        {
+          "emoji": "🏅",
+          "text": "Cultural Immersion Certificate"
+        },
+        {
+          "emoji": "📜",
+          "text": "Language learning certificate"
+        },
+        {
+          "emoji": "🤝",
+          "text": "On-ground support"
+        }
+      ]
+    },
+    {
+      "name": "Deep Immersion",
+      "price": "₹1.75",
+      "unit": "lakhs",
+      "tagline": "Live it. Learn it. Become part of it.",
+      "icon": null,
+      "color": "from-primary/20 to-primary/5",
+      "accent": "text-primary",
+      "accentBg": "bg-primary/10",
+      "border": "border-primary/50",
+      "popular": true,
+      "days": "10 Days",
+      "bestFor": [
+        {
+          "emoji": "🧑‍🎓",
+          "text": "Teenagers & college students"
+        },
+        {
+          "emoji": "🎉",
+          "text": "Students attracted by fun + Japan"
+        }
+      ],
+      "features": [
+        {
+          "emoji": "🏠",
+          "text": "Homestay in Mie"
+        },
+        {
+          "emoji": "🎵",
+          "text": "Music, Karaoke, Onsen & Sports"
+        },
+        {
+          "emoji": "🗣️",
+          "text": "Language learning"
+        },
+        {
+          "emoji": "✍️",
+          "text": "Calligraphy"
+        },
+        {
+          "emoji": "👘",
+          "text": "Kimono / Yukata experience"
+        },
+        {
+          "emoji": "🍱",
+          "text": "Japanese food experience"
+        },
+        {
+          "emoji": "🗺️",
+          "text": "Ise / Shima local exploration"
+        },
+        {
+          "emoji": "🎡",
+          "text": "Spain Mura or local attraction"
+        },
+        {
+          "emoji": "🏅",
+          "text": "Cultural Immersion Certificate"
+        },
+        {
+          "emoji": "📜",
+          "text": "Language learning certificate"
+        },
+        {
+          "emoji": "🤝",
+          "text": "On-ground support"
+        },
+        {
+          "emoji": "🌆",
+          "text": "Osaka / Kyoto weekend"
+        },
+        {
+          "emoji": "🎢",
+          "text": "USJ / Historic visits"
+        },
+        {
+          "emoji": "🏙️",
+          "text": "City life & youth-friendly Japan"
+        }
+      ]
+    },
+    {
+      "name": "Premium",
+      "price": "₹2.19",
+      "unit": "lakhs",
+      "tagline": "The complete, white-glove Japan journey",
+      "icon": null,
+      "color": "from-amber-400/20 to-amber-600/5",
+      "accent": "text-amber-600",
+      "accentBg": "bg-amber-100",
+      "border": "border-amber-400/50",
+      "days": "14 Days",
+      "bestFor": [
+        {
+          "emoji": "🏆",
+          "text": "Serious students & premium schools"
+        },
+        {
+          "emoji": "👨‍👩‍👧",
+          "text": "Parents who want full value"
+        },
+        {
+          "emoji": "🇯🇵",
+          "text": "Students considering Japan for future studies"
+        }
+      ],
+      "features": [
+        {
+          "emoji": "🏯",
+          "text": "Mie full immersion"
+        },
+        {
+          "emoji": "🎵",
+          "text": "Music, Karaoke, Onsen & Sports"
+        },
+        {
+          "emoji": "🗣️",
+          "text": "Language learning"
+        },
+        {
+          "emoji": "✍️",
+          "text": "Calligraphy"
+        },
+        {
+          "emoji": "👘",
+          "text": "Kimono / Yukata experience"
+        },
+        {
+          "emoji": "🍱",
+          "text": "Japanese food experience"
+        },
+        {
+          "emoji": "🗺️",
+          "text": "Ise / Shima local exploration"
+        },
+        {
+          "emoji": "🎡",
+          "text": "Spain Mura or local attraction"
+        },
+        {
+          "emoji": "🏅",
+          "text": "Cultural Immersion Certificate"
+        },
+        {
+          "emoji": "📜",
+          "text": "Language learning certificate"
+        },
+        {
+          "emoji": "🤝",
+          "text": "On-ground support"
+        },
+        {
+          "emoji": "✈️",
+          "text": "Two weekend trips"
+        },
+        {
+          "emoji": "⛩️",
+          "text": "Kyoto + Osaka"
+        },
+        {
+          "emoji": "🎭",
+          "text": "More cultural activities"
+        },
+        {
+          "emoji": "🎖️",
+          "text": "More certificate value"
+        }
+      ]
+    }
+  ],
+  "flights": [
+    {
+      "label": "Option 1",
+      "text": "Flight tickets are not included in the program fee. After enrollment, our team can assist students in finding suitable round-trip flights from India to Japan. The final airfare will depend on the departure city, airline, travel date, booking time, and seat availability."
+    },
+    {
+      "label": "Option 2",
+      "text": "For students who want fixed-budget planning, we can provide a flight estimate package. Final booking will only be done after confirming real-time airline fares. If prices increase due to late confirmation or airline fare changes, the difference must be paid by the student."
+    }
+  ],
+  "team": [
+    {
+      "name": "Aakash Aanand",
+      "role": "Program Planner & On-Ground Coordinator",
+      "img": "/assets/team-aakash-D3cvcEyX.jpg",
+      "bio": "Aakash Aanand is an India-born professional currently working in Japan, with a deep understanding of both cultures. As the planner and on-ground coordinator, he ensures that every student receives continuous support and a smooth experience throughout the program.",
+      "vision": "Driven by the belief that combining the street-smart mindset of India with the discipline of Japan creates powerful individuals, Aakash created this program to offer students a unique opportunity for personal and global growth. His vision is to build meaningful connections between India and Japan while helping students develop the mindset needed to succeed internationally."
+    },
+    {
+      "name": "Hirai Eriko",
+      "role": "Program Host & Cultural Mentor",
+      "img": "/assets/team-eriko-bxZXhF8f.jpg",
+      "bio": "Hirai Eriko is the owner and host of the program, welcoming students into her home to provide an authentic Japanese homestay experience. Through her guidance, students gain a genuine understanding of Japanese culture, values, and daily life.",
+      "vision": "A self-made individual who built her life from the ground up, Eriko brings strength, warmth, and real-life perspective to the program—making each student's experience not just comfortable, but truly meaningful and inspiring."
+    }
+  ],
+  "benefits": [
+    {
+      "icon": null,
+      "title": "Language Learning Certificate",
+      "highlight": "Recognised by a Japanese language school",
+      "body": "Strengthens university applications and resumes, demonstrating commitment to international learning."
+    },
+    {
+      "icon": null,
+      "title": "Cultural Immersion Certificate",
+      "highlight": "Official program certificate",
+      "body": "Showcases global exposure, cross-cultural understanding, and personal development to the world."
+    },
+    {
+      "icon": null,
+      "title": "Practical Cross-Cultural Communication",
+      "highlight": "Engage with hosts, teachers & locals",
+      "body": "Improves communication skills, confidence, and the ability to thrive in multicultural environments."
+    },
+    {
+      "icon": null,
+      "title": "Personal Growth & Global Mindset",
+      "highlight": "Life outside your comfort zone",
+      "body": "Develops leadership, maturity, independence, and a broader perspective on the world."
+    },
+    {
+      "icon": null,
+      "title": "Memories & International Connections",
+      "highlight": "Lifelong friendships in Japan",
+      "body": "Builds an international network and creates stories and relationships that stay with you for life."
+    }
+  ],
+  "why": [
+    {
+      "lead": "Traveling beyond one's familiar environment",
+      "rest": " is one of the most powerful forms of education. A change of scenery challenges students to step outside their comfort zones, develop independence, broaden their perspectives, and gain a deeper understanding of the world around them. These experiences play a vital role in personal growth, confidence-building, and overall development."
+    },
+    {
+      "lead": "Through living with a Japanese family,",
+      "rest": " engaging in language learning, and experiencing university environments firsthand, students gain insights that cannot be taught in a classroom. They develop the ability to adapt, communicate across cultures, and think globally — skills that are increasingly valued by universities, employers, and future leaders worldwide."
+    },
+    {
+      "lead": "Unlike large, generic study tours,",
+      "rest": " this is a small-group, personalized experience guided directly from Japan. Every aspect of the program is carefully curated to ensure students do not simply visit Japan — they experience it, understand it, and learn from it in a meaningful way."
+    }
+  ],
+  "availability": [
+    {
+      "month": 6,
+      "year": 2026,
+      "seats": 2,
+      "status": "limited",
+      "label": "July"
+    },
+    {
+      "month": 7,
+      "year": 2026,
+      "seats": 1,
+      "status": "limited",
+      "label": "August"
+    },
+    {
+      "month": 8,
+      "year": 2026,
+      "seats": 4,
+      "status": "available",
+      "label": "September"
+    },
+    {
+      "month": 9,
+      "year": 2026,
+      "seats": 5,
+      "status": "available",
+      "label": "October"
+    },
+    {
+      "month": 10,
+      "year": 2026,
+      "seats": 4,
+      "status": "available",
+      "label": "November"
+    },
+    {
+      "month": 11,
+      "year": 2026,
+      "seats": 3,
+      "status": "filling",
+      "label": "December"
+    }
+  ],
+  "photos": [
+    "/assets/img1-Zd9GoW1y.jpeg",
+    "/assets/img2-zuLwOe39.jpeg",
+    "/assets/img3-LLMJ8O-o.jpeg",
+    "/assets/img4-Cl9UTN4W.jpeg",
+    "/assets/img5-DSlgbsYi.jpeg",
+    "/assets/img6-BcUrDpcc.jpeg",
+    "/assets/img7-CH-6PFlR.jpeg",
+    "/assets/img8-mDeylv1H.jpeg",
+    "/assets/img9-B4-VHHf4.jpeg",
+    "/assets/img10-pa2H0LaQ.jpeg",
+    "/assets/img11-Do-3OPyv.jpeg",
+    "/assets/img12-BdZXHUC4.jpeg",
+    "/assets/img13-m0t8ZYVM.jpeg",
+    "/assets/img14-knNat3Lz.jpeg",
+    "/assets/img15-DOEe-WGI.jpeg",
+    "/assets/img16-SH-Srwz7.jpeg",
+    "/assets/img17-DgQ5BLob.jpeg",
+    "/assets/img18-DzdSOuaO.jpeg",
+    "/assets/img19-DDmcQUKU.jpeg",
+    "/assets/img20-DuxGOrus.jpeg",
+    "/assets/img21-BxrpP9g7.jpeg",
+    "/assets/img22-Lp6Z1d-T.jpeg",
+    "/assets/img23-Db3pRTsB.jpeg",
+    "/assets/img24-DHteMvdV.jpeg"
+  ],
+  "videos": [
+    "/assets/video1-n4HAz6_n.mp4",
+    "/assets/video2-B5XTNXZK.mp4",
+    "/assets/video3-DiLackF6.mp4",
+    "/assets/video4-CShlbNwy.mp4"
+  ]
+}
