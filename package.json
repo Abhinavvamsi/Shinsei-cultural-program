@@ -1,0 +1,7 @@
+{
+  "name": "shinsei-cultural-program",
+  "private": true,
+  "scripts": { "db:setup": "node scripts/setup-database.js" },
+  "dependencies": { "@neondatabase/serverless": "^1.0.0" },
+  "engines": { "node": ">=22" }
+}

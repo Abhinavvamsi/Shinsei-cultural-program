@@ -1,0 +1,130 @@
+header nav { gap: 15px; font-size: 12px; }
+header nav a[aria-current="page"] { color: var(--red); }
+.chapter-hub { padding-top: 50px; padding-bottom: 65px; }
+.chapter-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+.chapter-card { padding: 30px; border: 1px solid #e6cfd4; border-radius: 18px; background: #fffafa; transition: transform .35s cubic-bezier(.2,1.6,.4,1); }
+.chapter-card:hover { transform: translateY(-6px); }
+.chapter-card h3 { font-size: 23px; }
+.chapter-card h3 span { color: var(--red); }
+.chapter-card p { color: var(--muted); line-height: 1.7; margin: 0; }
+.chapter-links { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 30px; padding-bottom: 40px; }
+.chapter-links a { border: 1px solid #e6cfd4; border-radius: 30px; padding: 12px 18px; font-size: 14px; }
+.chapter-links a[aria-current="page"] { background: var(--red); color: white; }
+@media(max-width:700px) {
+  header nav { font-size: 16px; }
+  .chapter-links { position: static; background: transparent; }
+  .chapter-grid { grid-template-columns: 1fr; }
+}
+@media(prefers-reduced-motion:reduce) { .chapter-card { transition: none; } }
+.destination-tabs { flex-wrap: wrap; gap: 10px; }
+.destination-tabs button { border-radius: 28px; transition: transform .3s cubic-bezier(.2,1.6,.4,1), background .2s; }
+.destination-tabs button:hover { transform: translateY(-4px); }
+.destination-tabs button[aria-selected="true"] { background: var(--red); border-color: var(--red); color: white; }
+.destination-panel { padding: clamp(25px,5vw,55px); border: 1px solid #edcbd3; border-radius: 20px; background: #fbeef1; animation: panel-in .4s ease; }
+.destination-panel[hidden] { display: none; }
+.destination-panel h3 { font: 500 clamp(30px,4vw,48px)/1.15 Manrope,sans-serif; margin-bottom: 18px; }
+.destination-panel p { color: var(--muted); font-size: 18px; line-height: 1.7; margin: 0; }
+@media(prefers-reduced-motion:reduce) { .destination-panel { animation: none; } .destination-tabs button { transition: none; } }
+.chapter-card { position: relative; overflow: hidden; padding: 0; min-height: 245px; color: white; background: #233137; display: flex; flex-direction: column; justify-content: flex-end; }
+.chapter-card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, #111a21e6, #111a2110), var(--chapter-image) center/cover; transition: transform .5s; }
+.chapter-card:hover::before { transform: scale(1.05); }
+.chapter-card h3, .chapter-card p { position: relative; z-index: 1; padding-inline: 24px; }
+.chapter-card h3 { margin-bottom: 8px; }
+.chapter-card p { color: #f4f4f4; padding-bottom: 22px; }
+.chapter-card:nth-child(1) { --chapter-image: url("assets/about-sea-3RHVCpx6.jpg"); }
+.chapter-card:nth-child(2) { --chapter-image: url("assets/group-meal-DeNzjvY6.jpg"); }
+.chapter-card:nth-child(3) { --chapter-image: url("assets/tokyo-tower-night.jpg"); }
+.chapter-card:nth-child(4) { --chapter-image: url("assets/cherry-blossom-C7wKlh4c.jpeg"); }
+.chapter-card:nth-child(5) { --chapter-image: url("assets/team-aakash-D3cvcEyX.jpg"); }
+.chapter-links { gap: 8px; }
+.chapter-links a { padding: 10px 15px; }
+@media(max-width:700px) {
+  .chapter-hub { padding-top: 24px; }
+  .chapter-grid { gap: 12px; }
+  .chapter-card { min-height: 205px; }
+  .chapter-links { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .chapter-links a { text-align: center; font-size: 12px; padding: 10px 8px; }
+  .past-program-media .video-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .past-program-media .gallery-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+.destination-panel img { width: 100%; height: clamp(220px,35vw,420px); object-fit: cover; border-radius: 14px; margin-bottom: 25px; }
+.fees .plan-card { min-width: 0; padding: clamp(22px,3vw,36px); border-radius: 18px; }
+.fees .plan-card > label { margin: 14px 0 24px; gap: 10px; }
+.fees .plan-card > p { min-height: 0; margin: 0 0 22px; }
+.price-breakdown { margin-bottom: 24px; }
+.price-breakdown p { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: start; gap: 18px; margin: 0; padding: 16px 0; border-bottom: 1px solid #e6dadd; font-size: 15px; line-height: 1.55; }
+.price-breakdown strong { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.price-breakdown .price-total { margin-top: 8px; padding: 18px 14px; border: 0; border-radius: 10px; background: var(--blush); }
+.price-breakdown small { display: block; margin-top: 16px; color: var(--muted); line-height: 1.6; }
+.plan-actions { display: flex; flex-direction: column; align-items: stretch; gap: 22px; margin-top: auto; padding-top: 8px; }
+.plan-actions .text-link { align-self: flex-start; margin: 0; }
+.fees .plan-actions .button { margin-top: 0; text-align: center; justify-content: center; line-height: 1.5; }
+@media(max-width:420px) {
+  .price-breakdown p { grid-template-columns: 1fr; gap: 6px; }
+  .price-breakdown strong { text-align: left; }
+  .fees .plan-card h3 { font-size: 26px; line-height: 1.2; }
+}
+.fees .plans-grid { align-items: start; }
+.extended-plan-photo { display: block; width: 100%; height: 220px; object-fit: cover; border-radius: 12px; margin: 0 0 24px; }
+.extended-plan-heading { margin: 0 0 16px; font-size: 18px; }
+.fees .plan-card .extended-plan-features { padding-top: 18px; margin-bottom: 20px; }
+.pending-price { padding: 20px; border-radius: 12px; background: var(--blush); margin-bottom: 22px; }
+.pending-price p { margin: 8px 0 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.chapter-price { display: block; position: relative; z-index: 1; padding: 0 24px 22px; font-size: 14px; line-height: 1.7; color: white; }
+.chapter-price strong { display: block; font-size: 19px; }
+@media(max-width:700px) { .extended-plan-photo { height: 180px; } }
+.chapter-links a {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition: transform .32s cubic-bezier(.2,1.5,.4,1), box-shadow .3s ease, background-color .3s ease, border-color .3s ease, color .3s ease;
+  animation: chapter-arrive .6s ease both;
+}
+.chapter-links a:nth-child(2) { animation-delay: .06s; }
+.chapter-links a:nth-child(3) { animation-delay: .12s; }
+.chapter-links a:nth-child(4) { animation-delay: .18s; }
+.chapter-links a:nth-child(5) { animation-delay: .24s; }
+.chapter-links a:nth-child(6) { animation-delay: .3s; }
+.chapter-links a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(110deg, transparent 25%, #ffffff55 50%, transparent 75%);
+  transform: translateX(-120%);
+  transition: transform .65s ease;
+}
+@media(hover:hover) and (pointer:fine) {
+  .chapter-links a:hover {
+    transform: translateY(-4px);
+    background-color: #fce6ec;
+    color: #a72c49;
+    border-color: #e88ca2;
+    box-shadow: 0 9px 22px #d94f7020;
+  }
+  .chapter-links a:hover::after { transform: translateX(120%); }
+  .chapter-links a[aria-current="page"]:hover { background-color: #d94362; color: white; }
+}
+.chapter-links a:focus-visible { outline: 3px solid var(--red); outline-offset: 4px; box-shadow: 0 0 0 7px #e4587015; }
+.chapter-links a:active { transform: scale(.97); }
+@keyframes chapter-arrive {
+  from { opacity: 0; translate: 0 10px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .chapter-links a, .chapter-links a::after { animation: none; transition: none; }
+  .chapter-links a:hover, .chapter-links a:active { transform: none; }
+}
+.motion-paused .chapter-links a, .motion-paused .chapter-links a::after { animation: none; transition: none; }
+.motion-paused .chapter-links a:hover, .motion-paused .chapter-links a:active { transform: none; }
+.activity-programs { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; margin: 32px 0; }
+.activity-program { padding: clamp(22px,3vw,36px); background: #f9f7f5; border: 1px solid #d7dfe0; border-radius: 18px; }
+.activity-program h3 { font: 600 27px/1.25 Manrope,sans-serif; margin-bottom: 14px; }
+.activity-program > p:not(.eyebrow) { color: var(--muted); line-height: 1.7; }
+.activity-program ul { padding-left: 22px; margin: 24px 0; }
+.activity-program li { padding-left: 5px; margin-bottom: 13px; line-height: 1.65; }
+.activity-program li::marker { color: var(--red); }
+@media(max-width:700px) { .activity-programs { grid-template-columns: 1fr; gap: 18px; } .activity-program h3 { font-size: 24px; } }
+.fees .plans-grid { align-items: stretch; }
+.fees .plan-card > .button { margin-top: auto; text-align: center; justify-content: center; line-height: 1.5; }
+.fees .plan-card .plan-actions { margin-top: auto; }

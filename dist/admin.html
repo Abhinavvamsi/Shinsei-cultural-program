@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Batch availability · SHINSEI</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="wrap" style="max-width:680px;padding-top:50px;padding-bottom:50px">
+<a href="index.html">← Shinsei home</a><h1 style="font-size:40px">Manage monthly batches</h1>
+<p>Set the number of available program batches. Each batch can contain 1–4 participants. Update the count after confirming or cancelling a booking.</p>
+<div id="google-signin"></div><p id="admin-status" role="status">Loading sign-in…</p>
+<form id="batch-form" hidden>
+<label>Month<input id="admin-month" type="month" required></label>
+<button type="button" id="load-month" class="button cream">Load current availability</button>
+<label>Available batches<input id="remaining" type="number" min="0" max="100" step="1" required></label>
+<button class="button dark" type="submit">Save availability</button>
+<button type="button" id="sign-out">Sign out</button>
+</form></main><script src="https://accounts.google.com/gsi/client" async defer></script><script src="admin.js" defer></script></body></html>
