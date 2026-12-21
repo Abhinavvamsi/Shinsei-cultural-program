@@ -7,20 +7,21 @@ for(let y=nowYear;y<=nowYear+10;y++){const option=document.createElement('option
 const count = () => Number(group ? duration.value : plan.selectedOptions[0]?.dataset.days);
 const valid=()=>month.value!==''&&year.value!==''&&Number(year.value)>=nowYear&&(Number(year.value)>nowYear||Number(month.value)>=nowMonth)&&Number.isInteger(count())&&count()>=1&&count()<=60&&(!group||(Number.isInteger(Number(participants.value))&&Number(participants.value)>=10&&Number(participants.value)<=500));
 const label=()=>`${month.options[month.selectedIndex].textContent} ${year.value}`;
-function render(){for(const option of month.options)option.disabled=option.value!==''&&Number(year.value)===nowYear&&Number(option.value)<nowMonth;if(month.selectedOptions[0]?.disabled)month.value='';apply.disabled=!valid();clear.disabled=!month.value&&!year.value;summary.textContent=valid()?`${label()} · ${count()} days${group?' · '+participants.value+' participants':''}. Exact dates to be confirmed.`:!month.value||!year.value?'Select your travel month and year.':'Enter a valid duration and participant count.'}
+function render(){for(const option of month.options)option.disabled=option.value!==''&&Number(year.value)===nowYear&&Number(option.value)<nowMonth;if(month.selectedOptions[0]?.disabled)month.value='';apply.disabled=form.dataset.fullyBooked==='true';clear.disabled=!month.value&&!year.value;summary.textContent=valid()?`${label()} · ${count()} days${group?' · '+participants.value+' participants':''}. Exact dates to be confirmed.`:!month.value||!year.value?'Select your travel month and year.':'Enter a valid duration and participant count.'}
 [month,year,plan,duration,participants].filter(Boolean).forEach(el=>el.addEventListener('change',render));[duration,participants].filter(Boolean).forEach(el=>el.addEventListener('input',render));clear.onclick=()=>{month.value='';year.value='';render()};
 document.addEventListener('click',e=>{const link=e.target.closest('[data-choose-plan]');if(!link||group)return;e.preventDefault();plan.value=link.dataset.choosePlan;document.querySelector('#plan-dialog')?.close();render();document.querySelector('#availability').scrollIntoView({behavior:'smooth'});plan.focus({preventScroll:true})});
+form.addEventListener('invalid', () => { const feedback=q('#form-feedback'); if(feedback) feedback.textContent='Please complete the required fields above before continuing to Google Forms.'; }, true);
 form.addEventListener('submit', event => {
   event.preventDefault();
   if (!valid() || !form.reportValidity()) return;
   const request = group
     ? `Educational and cultural group: ${participants.value} participants. ${count()}-day program.`
-    : `${count() === 12 ? 'Register interest in' : 'Request program fees and availability for'} ${plan.value}.`;
+    : `Request availability for ${plan.value}.`;
   const url = new URL(group ? 'https://wa.me/819060921408' : 'https://docs.google.com/forms/d/e/1FAIpQLSfkUCrYZzMmg-p3oKHcl1aE_OxoJ1BskaGXHn0yFd2EEbbzSg/viewform');
   const details = group ? '' : [
     ['Date flexibility', 'flexibility'], ['Participants', 'partySize'], ['Age', 'age'],
     ['Country of residence', 'country'], ['Contact email', 'contact']
-  ].map(([label, name]) => label + ': ' + form.elements.namedItem(name).value.trim()).join('\n');
+  ].map(([label, name]) => label + ': ' + String(form.elements.namedItem(name)?.value || '').trim()).join('\n');
   const message = `${request} Preferred travel month: ${label()}. Please confirm exact dates and availability.${details ? "\n" + details : ""}`;
   if (group) {
     url.searchParams.set('text', message);

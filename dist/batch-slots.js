@@ -15,6 +15,8 @@
   async function refresh() {
     const current = ++sequence;
     remaining = null;
+    form.dataset.fullyBooked = 'false';
+    submit.disabled = false;
     if (!key()) { message.textContent = 'Choose a month and year to see available batch slots.'; return; }
     const selectedMonth = month.selectedOptions[0].textContent + ' ' + year.value;
     message.textContent = 'Checking batch availability…';
@@ -28,7 +30,8 @@
       message.textContent += remaining === null ? 'Batch availability for this month is awaiting confirmation. You can send an enquiry.' :
         remaining === 0 ? 'This month is fully booked. Please choose another month.' :
         remaining + ' ' + (remaining === 1 ? 'batch slot available' : 'batch slots available') + ' · 1–4 participants per batch. Enquiries do not reserve a batch.';
-      submit.disabled = remaining === 0 || !key();
+      form.dataset.fullyBooked = String(remaining === 0);
+      submit.disabled = remaining === 0;
     } catch {
       if (current === sequence) message.textContent = 'Live batch availability is unavailable. The team will confirm availability with your enquiry.';
     }
