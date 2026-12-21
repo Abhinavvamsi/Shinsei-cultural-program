@@ -3,7 +3,7 @@ header nav a[aria-current="page"] { color: var(--red); }
 .chapter-hub { padding-top: 50px; padding-bottom: 65px; }
 .chapter-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
 .chapter-card { padding: 30px; border: 1px solid #e6cfd4; border-radius: 18px; background: #fffafa; transition: transform .35s cubic-bezier(.2,1.6,.4,1); }
-.chapter-card:hover { transform: translateY(-6px); }
+@media (hover: hover) and (pointer: fine) { .chapter-card:hover { transform: translateY(-6px); } }
 .chapter-card h3 { font-size: 23px; }
 .chapter-card h3 span { color: var(--red); }
 .chapter-card p { color: var(--muted); line-height: 1.7; margin: 0; }
@@ -27,13 +27,13 @@ header nav a[aria-current="page"] { color: var(--red); }
 @media(prefers-reduced-motion:reduce) { .destination-panel { animation: none; } .destination-tabs button { transition: none; } }
 .chapter-card { position: relative; overflow: hidden; padding: 0; min-height: 245px; color: white; background: #233137; display: flex; flex-direction: column; justify-content: flex-end; }
 .chapter-card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, #111a21e6, #111a2110), var(--chapter-image) center/cover; transition: transform .5s; }
-.chapter-card:hover::before { transform: scale(1.05); }
+@media (hover: hover) and (pointer: fine) { .chapter-card:hover::before { transform: scale(1.05); } }
 .chapter-card h3, .chapter-card p { position: relative; z-index: 1; padding-inline: 24px; }
 .chapter-card h3 { margin-bottom: 8px; }
 .chapter-card p { color: #f4f4f4; padding-bottom: 22px; }
 .chapter-card:nth-child(1) { --chapter-image: url("assets/about-sea-3RHVCpx6.jpg"); }
 .chapter-card:nth-child(2) { --chapter-image: url("assets/group-meal-DeNzjvY6.jpg"); }
-.chapter-card:nth-child(3) { --chapter-image: url("assets/tokyo-tower-night.jpg"); }
+.chapter-card:nth-child(3) { --chapter-image: url("assets/past-program-photo-11.jpg"); }
 .chapter-card:nth-child(4) { --chapter-image: url("assets/cherry-blossom-C7wKlh4c.jpeg"); }
 .chapter-card:nth-child(5) { --chapter-image: url("assets/team-aakash-D3cvcEyX.jpg"); }
 .chapter-links { gap: 8px; }
@@ -117,6 +117,20 @@ header nav a[aria-current="page"] { color: var(--red); }
 }
 .motion-paused .chapter-links a, .motion-paused .chapter-links a::after { animation: none; transition: none; }
 .motion-paused .chapter-links a:hover, .motion-paused .chapter-links a:active { transform: none; }
+/* Keep touch cards on a single painted background to avoid rounded-layer flicker. */
+@media (hover: none), (pointer: coarse) {
+  .chapter-card {
+    background: linear-gradient(0deg, #111a21e6, #111a2110), var(--chapter-image) center / cover;
+    transform: none;
+    transition: none;
+  }
+  .chapter-card::before { display: none; }
+  .chapter-card:hover, .chapter-card:active { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chapter-card, .chapter-card::before { transition: none; }
+  .chapter-card:hover, .chapter-card:hover::before { transform: none; }
+}
 .activity-programs { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; margin: 32px 0; }
 .activity-program { padding: clamp(22px,3vw,36px); background: #f9f7f5; border: 1px solid #d7dfe0; border-radius: 18px; }
 .activity-program h3 { font: 600 27px/1.25 Manrope,sans-serif; margin-bottom: 14px; }
