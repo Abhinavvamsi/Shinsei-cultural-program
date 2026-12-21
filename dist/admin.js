@@ -17,6 +17,7 @@ window.addEventListener('load', async () => {
     google.accounts.id.initialize({ client_id: config.clientId, callback: result => {
       credential = result.credential;
       form.hidden = false;
+      document.dispatchEvent(new CustomEvent('admin-auth', {detail:true}));
       status.textContent = 'Signed in. Only authorized administrators can save changes.';
     } });
     google.accounts.id.renderButton(document.querySelector('#google-signin'), { theme: 'outline', size: 'large' });
@@ -44,6 +45,7 @@ form.onsubmit = async event => {
 };
 document.querySelector('#sign-out').onclick = () => {
   credential = '';
+  document.dispatchEvent(new CustomEvent('admin-auth', {detail:false}));
   form.reset();
   form.hidden = true;
   google.accounts.id.disableAutoSelect();

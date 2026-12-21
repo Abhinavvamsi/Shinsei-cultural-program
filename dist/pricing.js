@@ -13,6 +13,7 @@
     status.textContent = currency === 'JPY' ? 'Base prices in Japanese yen.' : rate ? 'Indicative conversion · rate dated ' + date : 'Unable to load exchange rates. Select JPY to see base prices.';
   }
   select.addEventListener('change', render);
+  document.addEventListener('prices-updated', render);
   async function refresh() {
     try {
       const response = await fetch('https://api.frankfurter.dev/v1/latest?base=JPY', { signal: AbortSignal.timeout(10000) });
